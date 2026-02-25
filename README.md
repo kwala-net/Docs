@@ -1,6 +1,6 @@
 # Kwala Documentation
 
-Documentation for the **[Kwala Network](https://docs.Kwala.network)** - a decentralized workflow automation platform.
+Documentation for the **[Kwala Network](https://kwala.network/docs)** - a decentralized workflow automation platform.
 
 ## Development
 
